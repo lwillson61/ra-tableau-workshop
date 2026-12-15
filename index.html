@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raphael &amp; Associates · Tableau+ Workshop</title>
+<meta name="description" content="Workshop guide for Raphael &amp; Associates: Tableau Next, conversational analytics, Data Apps, and a hands-on build with Claude Code.">
+<meta name="theme-color" content="#001E5B">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+<link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon-180.png">
+<link rel="stylesheet" href="assets/css/sf-theme.css">
+<link rel="stylesheet" href="assets/css/ra.css">
+</head>
+<body class="sf-themed">
+<nav class="sf-nav">
+  <a href="index.html" class="sf-brand">
+    <img src="assets/icons/sf-logo.png" alt="Salesforce">
+    <span>R&amp;A · Tableau+ Workshop</span>
+  </a>
+  <div class="sf-nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="get-started.html">Get started</a>
+    <a href="claims-better.html">Better claims</a>
+    <a href="whats-next.html">What's next</a>
+    <a href="take-home.html">Take home</a>
+  </div>
+</nav>
+
+<aside class="ra-banner">
+  Here for the hands-on build? &nbsp;<a href="get-started.html">Start here →</a>
+</aside>
+
+<section class="sf-hero">
+  <div class="sf-hero-inner">
+    <div>
+      <p class="eyebrow">Tuesday, December 15, 2026 · 90 minutes</p>
+      <h1>Raphael &amp; Associates · <span class="accent">Tableau+ Workshop</span></h1>
+      <p class="lede">From overnight reports to answers on demand. See what better looks like for claims, T&amp;E billing and QA — then build a governed dashboard yourself by talking to an AI assistant in plain English.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:16px;">
+        <a class="btn btn-primary" href="get-started.html">Get started →</a>
+        <a class="btn btn-secondary" href="#agenda">View the agenda</a>
+      </div>
+    </div>
+    <div class="astro">
+      <img src="assets/astro/astro-peace.png" alt="Astro, the Salesforce mascot, giving a peace sign">
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="ra-box connect">
+    <h3>Get connected</h3>
+    <div class="ra-connect-grid">
+      <div><div class="label">Wi-Fi network</div><div class="value">SalesforceGuest</div></div>
+      <div><div class="label">Your virtual machine</div><div class="value"><a href="https://hotpass.demo.tableau.com/" target="_blank" rel="noopener">hotpass.demo.tableau.com</a></div></div>
+      <div><div class="label">Workshop guide</div><div class="value">This page</div></div>
+    </div>
+  </div>
+
+  <section id="agenda">
+    <p class="ra-eyebrow" style="margin-top:40px;">Agenda</p>
+    <h2>90 minutes. Two demos, one build.</h2>
+    <p class="ra-lede">Sections 3, 4 and 5 are where you'll see and do the most. Section 4 is fully hands-on on your own workshop environment.</p>
+
+    <div class="ra-agenda">
+      <div class="ra-agenda-item">
+        <div class="ra-agenda-num">1</div>
+        <div>
+          <div class="ra-meta">5 min</div>
+          <h3>Welcome and goals</h3>
+          <p>Introductions with Madeline Gross (Core Account Executive), Cassidy Quattro (Tableau Account Executive) and Linus Willson (Tableau Solutions Engineer), and what we want you to leave with today.</p>
+        </div>
+      </div>
+
+      <div class="ra-agenda-item">
+        <div class="ra-agenda-num">2</div>
+        <div>
+          <div class="ra-meta">10 min</div>
+          <h3>How R&amp;A uses Tableau today</h3>
+          <p>A quick look back at where you are: carrier reporting (loss runs and bordereaux), daily T&amp;E billing checks across 2,500+ line items, and QA and compliance flags for missing policy information, unrecorded diary tasks and lagging reserve changes — all built on an overnight SQL snapshot.</p>
+        </div>
+      </div>
+
+      <div class="ra-agenda-item featured">
+        <div class="ra-agenda-num">3</div>
+        <div>
+          <div class="ra-meta">20 min <span class="ra-tag">Live demo</span></div>
+          <h3>What you can do tomorrow</h3>
+          <p>A live look at what better looks like for a claims administrator, on synthetic claims data:</p>
+          <ul>
+            <li><strong>Claims &amp; T&amp;E Command Center</strong> — a Tableau Next dashboard with T&amp;E billed vs. pace, unbilled T&amp;E, open claim files and cycle time, plus unbilled T&amp;E by carrier and open files by program and age.</li>
+            <li><strong>Conversational analytics</strong> — ask the analytics agent questions right on the dashboard, like <em>"How is our T&amp;E pacing this week?"</em></li>
+            <li><strong>Data App for carrier loss runs</strong> — carriers pick a program and get KPIs, incurred by accident year and a claim-level loss run on their own.</li>
+          </ul>
+          <p><a href="claims-better.html">See the companion page →</a></p>
+        </div>
+      </div>
+
+      <div class="ra-agenda-item featured">
+        <div class="ra-agenda-num">4</div>
+        <div>
+          <div class="ra-meta">35 min <span class="ra-tag hands-on">Hands-on</span></div>
+          <h3>Hands-on build</h3>
+          <p>You'll use Claude Code on a provided virtual machine connected to your own Salesforce workshop org.</p>
+          <ul>
+            <li><strong>Core build (~20 min)</strong> — build the CloudKicks executive dashboard with five plain-English prompts: add a governed metric, build the dashboard, embed it with an AI insight card, and ask the AI agent what's going on.</li>
+            <li><strong>Make it yours (10–15 min)</strong> — reframe the build for claims: retitle the dashboard in claims language, add a widget, and ask the agent a claims-style question.</li>
+          </ul>
+          <p><a href="get-started.html">Step-by-step guide →</a></p>
+        </div>
+      </div>
+
+      <div class="ra-agenda-item featured">
+        <div class="ra-agenda-num">5</div>
+        <div>
+          <div class="ra-meta">15 min <span class="ra-tag">Roadmap</span></div>
+          <h3>What's new and what's next</h3>
+          <p>Where Tableau Next and Data Apps are heading:</p>
+          <ul>
+            <li>AI tools and skills for building and publishing Data Apps, and sharing them in Slack</li>
+            <li>Conversational agent integration and native Salesforce actions</li>
+            <li>Tableau Studio for AI-assisted authoring, with governed publishing</li>
+          </ul>
+          <p>Plus what it means for R&amp;A. <a href="whats-next.html">See the roadmap →</a></p>
+        </div>
+      </div>
+
+      <div class="ra-agenda-item">
+        <div class="ra-agenda-num">6</div>
+        <div>
+          <div class="ra-meta">5 min</div>
+          <h3>Wrap-up and next steps</h3>
+          <p>Agree on a working session to enable Tableau Next with your team. <a href="take-home.html">What you take home →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="ra-divider">
+
+  <section>
+    <p class="ra-eyebrow">What you walk out with</p>
+    <h2>Practical, not theoretical.</h2>
+    <div class="ra-cards">
+      <div class="ra-card">
+        <h3>A dashboard you built</h3>
+        <p>A governed executive dashboard on your own Salesforce workshop org, built from a plain-English conversation. It stays live for 15 days.</p>
+      </div>
+      <div class="ra-card">
+        <h3>A picture of "better" for claims</h3>
+        <p>How T&amp;E pacing, unbilled T&amp;E and stale files could surface on their own — and how leaders can just ask.</p>
+      </div>
+      <div class="ra-card">
+        <h3>A crawl-walk-run path to AI</h3>
+        <p>Start with governed dashboards, add plain-language questions, then extend to carrier self-service and actions in Salesforce.</p>
+      </div>
+      <div class="ra-card">
+        <h3>The full toolkit</h3>
+        <p>The open-source workshop repository — skills, components and sample data — yours to keep and reuse.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sf-footer">
+  <div class="wrap">
+    <div>
+      <div>© 2026 Salesforce, Inc. · Raphael &amp; Associates Tableau+ Workshop</div>
+      <div class="ra-attrib">Adapted from the open-source <a href="https://github.com/tcufrogger/tableau-vibe-coding-workshop-starter-kit">Tableau Vibe Coding Workshop starter kit</a> (MIT License).</div>
+    </div>
+    <div>
+      <a href="get-started.html">Get started</a> ·
+      <a href="claims-better.html">Better claims</a> ·
+      <a href="whats-next.html">What's next</a> ·
+      <a href="take-home.html">Take home</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

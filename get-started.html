@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get started · Raphael &amp; Associates Tableau+ Workshop</title>
+<meta name="description" content="Step-by-step guide for the hands-on build: connect, open your virtual machine, and build a dashboard with Claude Code.">
+<meta name="theme-color" content="#001E5B">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+<link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon-180.png">
+<link rel="stylesheet" href="assets/css/sf-theme.css">
+<link rel="stylesheet" href="assets/css/ra.css">
+</head>
+<body class="sf-themed">
+<nav class="sf-nav">
+  <a href="index.html" class="sf-brand">
+    <img src="assets/icons/sf-logo.png" alt="Salesforce">
+    <span>R&amp;A · Tableau+ Workshop</span>
+  </a>
+  <div class="sf-nav-links">
+    <a href="index.html">Home</a>
+    <a href="get-started.html" class="active">Get started</a>
+    <a href="claims-better.html">Better claims</a>
+    <a href="whats-next.html">What's next</a>
+    <a href="take-home.html">Take home</a>
+  </div>
+</nav>
+
+<aside class="ra-banner">
+  <strong>Wi-Fi:</strong> <code>SalesforceGuest</code> &nbsp;·&nbsp; <strong>Virtual machine:</strong> <a href="https://hotpass.demo.tableau.com/" target="_blank" rel="noopener">hotpass.demo.tableau.com</a>
+</aside>
+
+<section class="sf-hero ra-hero-small">
+  <div class="sf-hero-inner">
+    <div>
+      <p class="eyebrow">Section 4 · Hands-on build · 35 minutes</p>
+      <h1>Build a dashboard <span class="accent">by talking to it.</span></h1>
+      <p class="lede">Get set up in three steps, run five prompts to build the CloudKicks executive dashboard, then make it yours with a claims twist.</p>
+    </div>
+    <div class="astro">
+      <img src="assets/astro/astro-point.png" alt="Astro pointing the way">
+    </div>
+  </div>
+</section>
+
+<main>
+  <h2 class="ra-section-title" style="margin-top:0;">Get set up</h2>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">1</div>
+    <div>
+      <h3>Connect to Wi-Fi</h3>
+      <p>Join the <code>SalesforceGuest</code> network.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">2</div>
+    <div>
+      <h3>Open your virtual machine</h3>
+      <p>Go to <a href="https://hotpass.demo.tableau.com/" target="_blank" rel="noopener"><strong>hotpass.demo.tableau.com</strong></a> and enter the workshop code your presenter shares.</p>
+      <p>Your virtual desktop (an AWS WorkSpace in your browser) comes ready with Claude Code, the Salesforce command line, VS Code, and a private Salesforce workshop org that's just for you. Nothing is installed on your laptop.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">3</div>
+    <div>
+      <h3>Open Claude Code</h3>
+      <p>On the virtual desktop, double-click <em>Start Workshop</em>. It gets the workshop files ready, connects to Salesforce and opens Claude Code for you.</p>
+    </div>
+  </div>
+
+  <h2 class="ra-section-title">The core build: five prompts (~20 min)</h2>
+  <p class="ra-lede">You'll help <strong>CloudKicks</strong>, a sneaker brand. Their CEO has a board meeting Tuesday, wholesale accounts are slipping, and nobody can say why. Copy each prompt into Claude Code, press Enter, and follow along — Claude explains what it's doing in plain English.</p>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">1</div>
+    <div>
+      <h3>Say hello</h3>
+      <div class="ra-code">hey</div>
+      <p class="expect"><strong>What to expect:</strong> Claude welcomes you to the CloudKicks story and connects your Salesforce workshop org. A browser tab may open asking you to log in to Salesforce — it's two clicks. When Claude asks if you're ready, say <code>go</code>.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">2</div>
+    <div>
+      <h3>Add a governed metric</h3>
+      <div class="ra-code">add a deal health metric</div>
+      <p class="expect"><strong>What to expect:</strong> Claude adds a <em>Deal Health</em> formula (amount × probability ÷ days to close) to the Sales Cloud semantic model and makes it available to the AI agent. It tells you how the metric is classified — that's how Tableau Next keeps metrics governed and consistent.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">3</div>
+    <div>
+      <h3>Build the dashboard</h3>
+      <div class="ra-code">build me the Sales Operations dashboard</div>
+      <p class="expect"><strong>What to expect:</strong> Claude builds the CloudKicks executive dashboard on your org — governed KPI tiles, a pipeline chart, an AI briefing card and an at-risk accounts table. Open the link it gives you to see it in Tableau Next.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">4</div>
+    <div>
+      <h3>Embed it and add an AI insight card</h3>
+      <div class="ra-code">embed this dashboard on the Account page and add an AI insight card</div>
+      <p class="expect"><strong>What to expect:</strong> Claude adds an AI insight card to the dashboard and puts the dashboard inside the Salesforce Sales app as its own tab, so people see it where they already work.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">5</div>
+    <div>
+      <h3>Ask the AI agent</h3>
+      <div class="ra-code">what's driving the drop in our top account?</div>
+      <p class="expect"><strong>What to expect:</strong> Claude sets up the question and leaves a <em>Tableau Agent Prompts.txt</em> file on your desktop with three ready-made questions. Paste them into Tableau Agent on your dashboard to get answers grounded in the same governed data.</p>
+    </div>
+  </div>
+
+  <h2 class="ra-section-title">Make it yours: claims edition (10–15 min)</h2>
+  <div class="ra-box note">
+    <strong>Good to know:</strong> your workshop org holds CloudKicks sales data. These prompts change the language and add pieces to your dashboard, but the data underneath stays the same. The point is to see how quickly the same pattern bends toward claims work — on R&amp;A's real data, these become real answers.
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">A</div>
+    <div>
+      <h3>Change the story to claims</h3>
+      <div class="ra-code">change the story to a claims administrator: claim files, adjusters, carriers, reserves, diaries and T&amp;E billing</div>
+      <p class="expect"><strong>What to expect:</strong> Claude asks a few quick questions — your role, your industry, and your version of "wholesale accounts dropping" (try <em>"unbilled T&amp;E piling up and files going stale"</em>). It then retitles every tile on your dashboard in claims language. Same governed metrics underneath, just your vocabulary.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">B</div>
+    <div>
+      <h3>Add a claims widget</h3>
+      <div class="ra-code">add a widget showing unbilled T&amp;E by carrier</div>
+      <p class="expect"><strong>What to expect:</strong> Claude picks a component from the workshop's library (or builds a new one from your description) and drops it onto your dashboard.</p>
+    </div>
+  </div>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">C</div>
+    <div>
+      <h3>Ask a QA question</h3>
+      <div class="ra-code">ask Agentforce which files have no diary in 30 days</div>
+      <p class="expect"><strong>What to expect:</strong> the agent answers only from data it's allowed to see. In the workshop org it will point you to the closest match or tell you that data isn't there — that's governance doing its job. On R&amp;A's data, this is exactly the question your QA team asks every week.</p>
+    </div>
+  </div>
+
+  <h2 class="ra-section-title">If something gets stuck</h2>
+  <div class="ra-box panic">
+    <p style="margin-top:0;">If a step hangs, a dashboard won't load, or Claude Code freezes, type:</p>
+    <div class="ra-code">/panic</div>
+    <p>This clears out whatever was half-built on your org and takes you back to a clean start in about a minute. It's safe to run any time. If it doesn't respond, try <code>start over</code>.</p>
+    <p style="margin-bottom:0;"><strong>If <em>you</em> are stuck</strong> — a question, or a term you don't recognize — just raise your hand. That's what we're here for.</p>
+  </div>
+
+  <h2 class="ra-section-title">When you're done</h2>
+  <div class="ra-step">
+    <div class="ra-agenda-num">✓</div>
+    <div>
+      <h3>Get your links</h3>
+      <div class="ra-code">send me the link</div>
+      <p class="expect"><strong>What to expect:</strong> Claude wraps up and gives you the link to your dashboard (your org stays live for 15 days) and the link to the workshop repository, which is yours to keep. <a href="take-home.html">More on what you take home →</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="sf-footer">
+  <div class="wrap">
+    <div>
+      <div>© 2026 Salesforce, Inc. · Raphael &amp; Associates Tableau+ Workshop</div>
+      <div class="ra-attrib">Adapted from the open-source <a href="https://github.com/tcufrogger/tableau-vibe-coding-workshop-starter-kit">Tableau Vibe Coding Workshop starter kit</a> (MIT License).</div>
+    </div>
+    <div>Need help? Raise your hand or find Madeline, Cassidy or Linus.</div>
+  </div>
+</footer>
+</body>
+</html>
