@@ -37,7 +37,7 @@
     <div>
       <p class="eyebrow">Section 4 · Hands-on build · 35 minutes</p>
       <h1>Build a dashboard <span class="accent">by talking to it.</span></h1>
-      <p class="lede">Build a dashboard in Tableau Studio by describing it, publish it to Tableau Cloud, ask the dashboard agent what's going on, then vibe-code a Data App.</p>
+      <p class="lede">Build a T&amp;E billing dashboard in Tableau Studio by describing it, publish it to Tableau Cloud, ask the dashboard agent what's going on, then vibe-code a Data App. All on synthetic claims data.</p>
     </div>
     <div class="astro">
       <img src="assets/astro/astro-point.png" alt="Astro pointing the way">
@@ -90,31 +90,31 @@
   </div>
 
   <h2 class="ra-section-title">2 · Build a dashboard in Tableau Studio (~12 min)</h2>
-  <p class="ra-lede">You'll use Sample - Superstore, the practice data on the workspace. Paste each prompt into the Tableau Agent pane and press Enter. Watch it connect, build and check its own work.</p>
+  <p class="ra-lede">You'll use <strong>R&amp;A T&amp;E Entries (synthetic)</strong>, a practice data source shaped like R&amp;A's T&amp;E billing: six carriers, six programs and about 42,000 time and expense entries. Paste each prompt into the Tableau Agent pane and press Enter.</p>
 
   <div class="ra-step">
     <div class="ra-agenda-num">1</div>
     <div>
-      <h3>Connect and build your first view</h3>
-      <div class="ra-code">Connect to Sample - Superstore and then show me Sales by Category.</div>
-      <p class="expect"><strong>What to expect:</strong> the agent connects to the data and builds a bar chart for you.</p>
+      <h3>Connect and find where unbilled T&amp;E sits</h3>
+      <div class="ra-code">Connect to the published data source R&amp;A T&amp;E Entries (synthetic) and show me Unbilled Amount by Carrier, sorted descending.</div>
+      <p class="expect"><strong>What to expect:</strong> one carrier is far ahead of the rest. Keep an eye on it.</p>
     </div>
   </div>
 
   <div class="ra-step">
     <div class="ra-agenda-num">2</div>
     <div>
-      <h3>See the trend</h3>
-      <div class="ra-code">Show monthly Sales and Profit as a line chart on a new sheet.</div>
+      <h3>See the pace</h3>
+      <div class="ra-code">On a new sheet, show weekly T&amp;E Amount by Entry Date for 2026 as a line chart, split by Entry Type.</div>
     </div>
   </div>
 
   <div class="ra-step">
     <div class="ra-agenda-num">3</div>
     <div>
-      <h3>Find the exceptions</h3>
-      <div class="ra-code">On a new sheet, build a bar of Profit by Sub-Category, sorted ascending, and color the bars that lose money red.</div>
-      <p class="expect"><strong>What to expect:</strong> a few sub-categories lose money. This is the same idea as spotting stale files or unbilled T&amp;E: the exceptions jump out.</p>
+      <h3>Find the exception</h3>
+      <div class="ra-code">On a new sheet, build a stacked bar of Unbilled Amount by Carrier, colored by Billing Status.</div>
+      <p class="expect"><strong>What to expect:</strong> most carriers' unbilled T&amp;E is just waiting to be billed. One carrier's is mostly held for another reason.</p>
     </div>
   </div>
 
@@ -122,8 +122,8 @@
     <div class="ra-agenda-num">4</div>
     <div>
       <h3>Add business logic</h3>
-      <div class="ra-code">Create a calculated field named Profit Ratio as SUM(Profit) / SUM(Sales), and show it by Region.</div>
-      <p class="expect"><strong>What to expect:</strong> the agent writes and checks the formula, and Profit Ratio appears in the Data pane.</p>
+      <div class="ra-code">Create a calculated field named Held Share: the Unbilled Amount where Billing Status is "Held - Awaiting Carrier Approval", divided by total Unbilled Amount. Show it by Carrier.</div>
+      <p class="expect"><strong>What to expect:</strong> the agent writes and checks the formula, and Held Share appears in the Data pane.</p>
     </div>
   </div>
 
@@ -131,8 +131,8 @@
     <div class="ra-agenda-num">5</div>
     <div>
       <h3>Compose the dashboard</h3>
-      <div class="ra-code">Build KPI tiles for Sales, Profit and Profit Ratio, then compose a dashboard called Sales Cockpit with the KPIs across the top, the monthly trend in the middle and the Sub-Category bar below.</div>
-      <p class="expect"><strong>What to expect:</strong> a new dashboard tab. Layout can be rough; resize containers the way you would in any Tableau dashboard. Then save it: <em>File → Save As</em>, and name it with your initials, for example <code>Sales Cockpit - JS</code>.</p>
+      <div class="ra-code">Build KPI tiles for total Amount, Unbilled Amount and Held Share, then compose a dashboard called T&amp;E Command Center with the KPIs across the top, the weekly trend in the middle and the carrier billing-status bar below.</div>
+      <p class="expect"><strong>What to expect:</strong> a new dashboard tab. Layout can be rough; resize containers the way you would in any Tableau dashboard. Then save it: <em>File → Save As</em>, and name it with your initials, for example <code>T&amp;E Command Center - JS</code>.</p>
     </div>
   </div>
 
@@ -142,8 +142,8 @@
     <div class="ra-agenda-num">1</div>
     <div>
       <h3>Publish your workbook</h3>
-      <p>Choose <em>Server → Publish Workbook</em>. Pick the workshop project for Raphael &amp; Associates, keep your initials in the name, leave <em>Include external files</em> checked, and click <em>Publish</em>.</p>
-      <p class="expect"><strong>What to expect:</strong> a browser opens with your dashboard on Tableau Cloud. It's now a governed asset with an owner, a project and permissions.</p>
+      <p>Choose <em>Server → Publish Workbook</em>. Pick the workshop project for Raphael &amp; Associates, keep your initials in the name, and click <em>Publish</em>.</p>
+      <p class="expect"><strong>What to expect:</strong> a browser opens with your dashboard on Tableau Cloud. It's now a governed asset with an owner, a project and permissions, and it reads the same published data source as everyone else's.</p>
     </div>
   </div>
 
@@ -161,10 +161,10 @@
     <div class="ra-agenda-num">2</div>
     <div>
       <h3>Ask it questions</h3>
-      <div class="ra-code">What were total sales in the most recent year, and how does that compare with the year before?</div>
-      <div class="ra-code">Which sub-categories lose money, and in which regions is it worst?</div>
-      <div class="ra-code">Is discounting behind the losses? Compare average discount and profit by sub-category.</div>
-      <p class="expect"><strong>What to expect:</strong> the first answer should match your Sales tile. The others go past what the dashboard shows. Ask the way you'd ask a colleague, and keep the time period in the question.</p>
+      <div class="ra-code">How much T&amp;E is unbilled right now, and which carrier holds the most of it?</div>
+      <div class="ra-code">Why is Northgate Specialty's unbilled T&amp;E so high? Break it down by billing status.</div>
+      <div class="ra-code">When did Northgate Specialty's held entries start, and how many days have they been unbilled on average?</div>
+      <p class="expect"><strong>What to expect:</strong> the first answer should match your Unbilled Amount tile. The others go past what the dashboard shows. Ask the way you'd ask a colleague.</p>
     </div>
   </div>
 
@@ -175,8 +175,8 @@
     <div>
       <h3>Describe the app</h3>
       <p>Back in Tableau Studio, open a new sheet and ask the agent:</p>
-      <div class="ra-code">Vibe-code a data app: one page with KPI cards for Sales, Profit and Profit Ratio, a monthly sales trend, and a list of the sub-categories losing money, reading the data in this workbook.</div>
-      <p class="expect"><strong>What to expect:</strong> the agent writes a custom app and embeds it in the sheet, reading the same data. Make it yours one sentence at a time: <em>"highlight anything losing money in red"</em> or <em>"use a dark theme"</em>. If the tile says Loading…, click Reload on it.</p>
+      <div class="ra-code">Vibe-code a data app: a carrier T&amp;E billing view with a carrier picker, KPI cards for Amount, Unbilled Amount and Held Share for the selected carrier, a weekly trend, and a list of the oldest unbilled entries, reading the data in this workbook.</div>
+      <p class="expect"><strong>What to expect:</strong> the agent writes a custom app and embeds it in the sheet, reading the same data. Make it yours one sentence at a time: <em>"highlight held entries in red"</em> or <em>"use a dark theme"</em>. If the tile says Loading…, click Reload on it.</p>
     </div>
   </div>
 
@@ -186,6 +186,18 @@
       <h3>Try publishing it</h3>
       <p>Save, then publish again with <em>Server → Publish Workbook</em>, using the same name.</p>
       <p class="expect"><strong>Good to know:</strong> the workshop's practice site may not allow apps like this to be published. If publishing fails, your app still works in Studio, and your dashboard from step 3 is already on Tableau Cloud.</p>
+    </div>
+  </div>
+
+  <h2 class="ra-section-title">Bonus: claims QA (if you finish early)</h2>
+
+  <div class="ra-step">
+    <div class="ra-agenda-num">★</div>
+    <div>
+      <h3>Find stale files</h3>
+      <p>In Tableau Studio, start a new workbook and ask:</p>
+      <div class="ra-code">Connect to the published data source R&amp;A Claim Files (synthetic). Which open files with Incurred Amount over $100K have had no reserve change in 60 days and no diary in 30 days? Show the count by Adjuster.</div>
+      <p class="expect"><strong>What to expect:</strong> a short list of adjusters, with one well ahead of the rest. This is the question your QA team asks every week.</p>
     </div>
   </div>
 
